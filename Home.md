@@ -1,3 +1,3 @@
 Lame-A-Saurus V2's Sequence Diagram
 
-![Sequence Diagram](CSC319-Twitter-Analysis/Sequence Diagram.png)
+![https://github.com/NotBattleFrog/CSC319-Twitter-Analysis/blob/master/Sequence%20Diagram.png)
